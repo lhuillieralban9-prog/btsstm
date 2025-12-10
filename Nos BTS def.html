@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>UFA Sainte-Marie – Nos BTS</title>
+  <style>
+    /* Couleurs institutionnelles de l’Ensemble Sainte-Marie / UFA Sainte-Marie */
+    :root {
+      --color-primary: #003366;   /* bleu foncé */
+      --color-secondary: #0066a1; /* bleu moyen / secondaire */
+      --color-accent: #f2a900;    /* accent doré / jaune-orangée */
+      --color-bg: #ffffff;
+      --color-text: #333333;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--color-primary);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+
+    header p {
+      margin: 5px 0 0;
+      font-size: 1.1em;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    /* Onglets (tabs) */
+    .tabs {
+      display: flex;
+      justify-content: center;
+      margin: 20px auto 10px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .tab-button {
+      border: none;
+      padding: 10px 20px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 20px;
+      background-color: var(--color-secondary);
+      color: #fff;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .tab-button:hover {
+      background-color: var(--color-primary);
+      transform: translateY(-1px);
+    }
+
+    .tab-button.active {
+      background-color: var(--color-accent);
+      color: #000;
+    }
+
+    .tab-content {
+      display: none;
+      margin-top: 20px;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    h2 {
+      color: var(--color-primary);
+      border-bottom: 3px solid var(--color-accent);
+      padding-bottom: 5px;
+    }
+
+    .highlight {
+      color: var(--color-accent);
+      font-weight: bold;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .box {
+      background-color: #f9f9f9;
+      border-left: 5px solid var(--color-accent);
+      padding: 15px;
+      margin: 20px 0;
+    }
+
+    footer {
+      background-color: var(--color-primary);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>UFA Sainte-Marie – Joinville-le-Pont</h1>
+    <p>Nos BTS en alternance : GPME, MCO, SIO & NDRC</p>
+  </header>
+
+  <div class="container">
+
+    <!-- Onglets de sélection -->
+    <div class="tabs">
+      <button class="tab-button active" data-target="gpme">BTS GPME</button>
+      <button class="tab-button" data-target="mco">BTS MCO</button>
+      <button class="tab-button" data-target="sio">BTS SIO</button>
+      <button class="tab-button" data-target="ndrc">BTS NDRC</button>
+    </div>
+
+    <!-- CONTENU BTS GPME -->
+    <section id="gpme" class="tab-content active">
+      <h2>BTS GPME</h2>
+      <p>Le <strong>BTS Gestion de la Petite et Moyenne Entreprise (GPME)</strong> forme des collaborateurs polyvalents, capables d’assister un dirigeant d’une PME dans les domaines clés de l’entreprise :</p>
+      <ul>
+        <li>Gestion administrative (dossiers clients/fournisseurs, organisation, communication…)</li>
+        <li>Gestion commerciale (prospection, relation client, suivi commercial)</li>
+        <li>Gestion des ressources humaines (administration du personnel, recrutement, suivi RH)</li>
+        <li>Gestion financière et comptable (facturation, suivi budgétaire, relances, tableaux de bord)</li>
+        <li>Participation au développement de la PME (veille, stratégie, communication interne/externe)</li>
+      </ul>
+      <p>Ce BTS offre une insertion professionnelle rapide ou la possibilité de poursuivre des études (licence pro, bachelor, école de commerce…).</p>
+
+      <div class="box">
+        <h2>Un atout majeur : le passage des examens en <span class="highlight">CCF</span></h2>
+        <p>À l’UFA Sainte-Marie de Joinville-le-Pont, nos étudiants bénéficient de la possibilité de passer la plupart des épreuves du BTS en <strong>Contrôle en Cours de Formation (CCF)</strong> — un dispositif rare parmi les centres de formation en alternance.</p>
+        <h3>✅ Les avantages pour nos élèves</h3>
+        <ul>
+          <li>Réduction du stress : les évaluations sont réparties dans l’année, dans un cadre familier.</li>
+          <li>Valorisation réelle des compétences : les étudiants sont évalués dans des situations concrètes, en lien avec leur alternance.</li>
+          <li>Apprentissage progressif : les compétences sont évaluées lorsqu’elles sont maîtrisées.</li>
+          <li>Accompagnement personnalisé : les formateurs suivent l’évolution de chaque étudiant jusqu’à l’épreuve.</li>
+          <li>Meilleurs taux de réussite : l’évaluation continue favorise la réussite des examens.</li>
+        </ul>
+        <p><em>Peu de centres d’alternance disposent de l’habilitation pour le CCF sur le BTS GPME — c’est ce qui fait de notre UFA une structure privilégiée, et un argument important pour les candidats en alternance.</em></p>
+      </div>
+
+      <h2>Un cadre d’enseignement favorable – petits effectifs & suivi personnalisé</h2>
+      <p>Notre UFA fonctionne avec des groupes à effectifs réduits, ce qui permet :</p>
+      <ul>
+        <li>Un suivi individualisé de chaque étudiant</li>
+        <li>Des cours plus interactifs et adaptés</li>
+        <li>Une préparation sereine aux épreuves CCF</li>
+        <li>Une proximité privilégiée entre l’équipe pédagogique, les apprentis et les entreprises d’accueil</li>
+      </ul>
+
+      <h2>Pourquoi choisir notre UFA ?</h2>
+      <ul>
+        <li>Une formation complète, polyvalente et professionnalisante (BTS GPME)</li>
+        <li>Un accompagnement renforcé grâce à de petits groupes</li>
+        <li>La possibilité de passer les examens en CCF — un avantage rare en alternance</li>
+        <li>Un cadre bienveillant, à l’image des valeurs de l’Ensemble Sainte-Marie : accompagnement, écoute et réussite.</li>
+      </ul>
+
+      <h2>Contact & informations pratiques</h2>
+      <p><strong>Adresse :</strong> 6 rue de l’Église, 94340 Joinville-le-Pont</p>
+      <p><strong>Téléphone :</strong> 06.31.09.47.33</p>
+	  <p><strong>Mail :</strong>c.furet@ensemblesaintemarie.fr</p>
+    </section>
+
+    <!-- CONTENU BTS MCO -->
+    <section id="mco" class="tab-content">
+      <h2>BTS MCO</h2>
+      <p>Le <strong>BTS Management Commercial Opérationnel (MCO)</strong> est un diplôme national d’État de niveau Bac +2.</p>
+      <p>Ce BTS forme des professionnels capables de :</p>
+      <ul>
+        <li>Gérer et développer l’activité d’une unité commerciale (magasin, boutique, point de vente, site marchand, etc.)</li>
+        <li>Assurer la gestion de la relation client, la vente-conseil, l’animation et la dynamisation de l’offre commerciale.</li>
+        <li>Manager et animer une équipe commerciale, organiser le travail, encadrer une équipe et coordonner les activités de vente.</li>
+        <li>Piloter les opérations commerciales : gestion des stocks, approvisionnements, suivi des budgets, analyse des performances, gestion opérationnelle.</li>
+        <li>S’adapter à un environnement commercial digitalisé, travailler la relation client, la communication, la fidélisation, la vente omnicanale.</li>
+      </ul>
+      <p>Selon le projet professionnel, le BTS MCO offre soit une insertion rapide dans le monde du travail (commerce, vente, management d’unité, etc.), soit la possibilité de poursuivre des études (licence pro, bachelor, etc.).</p>
+
+      <div class="box">
+        <h2>Un atout significatif : le passage des examens en <span class="highlight">CCF</span></h2>
+        <p>À l’UFA Sainte-Marie, les étudiants du BTS MCO bénéficient également du <strong>Contrôle en Cours de Formation (CCF)</strong> pour une partie des épreuves.</p>
+        <h3>✅ Les avantages pour nos élèves</h3>
+        <ul>
+          <li>Réduction du stress : les évaluations se déroulent tout au long de la formation, dans un cadre rassurant.</li>
+          <li>Évaluations en contexte réel : les compétences sont mesurées dans des situations professionnelles concrètes, en lien avec l’entreprise d’alternance.</li>
+          <li>Progressivité de l’apprentissage : les étudiants sont évalués au moment où les compétences sont réellement acquises.</li>
+          <li>Accompagnement personnalisé : l’équipe pédagogique suit et soutient chaque étudiant dans sa progression jusqu’à l’épreuve.</li>
+          <li>Valorisation de l’alternance et de l’expérience en entreprise : l’évaluation continue permet de montrer un profil professionnel opérationnel dès la sortie du BTS.</li>
+        </ul>
+        <p><em>Peu de centres de formation en alternance disposent de l’habilitation CCF pour le BTS MCO — c’est ce qui rend notre UFA Sainte-Marie particulièrement attractive et différenciante.</em></p>
+      </div>
+
+      <h2>Un cadre d’enseignement favorable – petits effectifs & suivi personnalisé</h2>
+      <p>À l’UFA Sainte-Marie, nous privilégions des groupes à effectifs réduits. Cela permet :</p>
+      <ul>
+        <li>Un suivi individualisé de chaque étudiant, favorisant la progression et la réussite.</li>
+        <li>Des cours interactifs, adaptables, et un accompagnement pédagogique de qualité.</li>
+        <li>Une préparation sereine aux épreuves (CCF ou autre), avec un encadrement de proximité.</li>
+        <li>Une relation forte entre les apprentis, l’équipe pédagogique et les entreprises partenaires.</li>
+      </ul>
+
+      <h2>Pourquoi choisir notre UFA pour votre BTS MCO ?</h2>
+      <ul>
+        <li>Une formation complète, sérieuse et professionnalisante (BTS MCO), adaptée aux besoins du commerce moderne.</li>
+        <li>Un accompagnement de qualité grâce à de petits groupes d’apprenants et un suivi personnalisé.</li>
+        <li>La possibilité, rare, de passer les examens en CCF — un avantage décisif pour la réussite et l’intégration professionnelle.</li>
+        <li>Un cadre pédagogique et humain en accord avec les valeurs de l’Ensemble Sainte-Marie : écoute, accompagnement, réussite.</li>
+      </ul>
+
+      <h2>Contact & informations pratiques</h2>
+      <p><strong>UFA Sainte-Marie – Joinville-le-Pont</strong></p>
+      <p>Pour toute information complémentaire sur l’alternance, les entreprises partenaires ou les modalités de formation, contactez-nous !</p>
+    <h2>Contact & informations pratiques</h2>
+      <p><strong>Adresse :</strong> 6 rue de l’Église, 94340 Joinville-le-Pont</p>
+      <p><strong>Téléphone :</strong> 06.31.09.47.33</p>
+	  <p><strong>Mail :</strong>c.furet@ensemblesaintemarie.fr</p>
+	</section>
+
+    <!-- CONTENU BTS SIO -->
+    <section id="sio" class="tab-content">
+      <h2>BTS SIO</h2>
+      <p>Le <strong>BTS Services Informatiques aux Organisations (SIO)</strong> forme des techniciens supérieurs capables de concevoir, réaliser, adapter et maintenir des solutions informatiques au service des organisations.</p>
+      <p>Deux grands champs de compétences sont développés :</p>
+      <ul>
+        <li>La mise en place, l’administration et la sécurisation des infrastructures réseaux et systèmes.</li>
+        <li>Le développement, l’adaptation et la maintenance d’applications informatiques (web, bases de données, outils métiers…).</li>
+      </ul>
+      <p>Les diplômés peuvent poursuivre en licence professionnelle, bachelor informatique, école d’ingénieurs, ou s’insérer directement sur des postes de technicien systèmes/réseaux, développeur, support informatique…</p>
+
+      <div class="box">
+        <h2>Un atout stratégique : le <span class="highlight">CCF</span> en BTS SIO</h2>
+        <p>À l’UFA Sainte-Marie, les étudiants du BTS SIO bénéficient eux aussi du <strong>Contrôle en Cours de Formation (CCF)</strong> pour certaines épreuves professionnelles.</p>
+        <h3>✅ Les avantages pour nos élèves</h3>
+        <ul>
+          <li>Des évaluations qui s’appuient sur des projets concrets, souvent en lien direct avec l’entreprise d’alternance.</li>
+          <li>Une réduction du stress d’un examen final unique au profit d’un contrôle progressif.</li>
+          <li>Une meilleure prise en compte de l’évolution des compétences techniques sur les deux années.</li>
+          <li>Un accompagnement rapproché des enseignants pour préparer chaque évaluation.</li>
+        </ul>
+        <p><em>Le recours au CCF en BTS SIO est un véritable levier de réussite pour des étudiants qui travaillent sur des projets techniques au long cours.</em></p>
+      </div>
+
+      <h2>Petits effectifs & suivi individualisé en informatique</h2>
+      <p>Les promotions de BTS SIO à l’UFA Sainte-Marie sont constituées de groupes à taille humaine, ce qui permet :</p>
+      <ul>
+        <li>Un suivi pédagogique individualisé, particulièrement important sur les projets informatiques.</li>
+        <li>Des séances de travaux pratiques mieux encadrées (réseaux, systèmes, développement).</li>
+        <li>Un accompagnement renforcé pour la recherche d’alternance et le suivi en entreprise.</li>
+      </ul>
+
+      <h2>Pourquoi choisir notre UFA pour votre BTS SIO ?</h2>
+      <ul>
+        <li>Une formation technique, professionnalisante, orientée vers les besoins réels des organisations.</li>
+        <li>Des projets concrets, réalisés en lien avec l’alternance.</li>
+        <li>Une évaluation en CCF qui valorise le travail sur la durée.</li>
+        <li>De petits effectifs qui garantissent un accompagnement personnalisé.</li>
+      </ul>
+	  <h2>Contact & informations pratiques</h2>
+      <p><strong>Adresse :</strong>6 rue de l’Église, 94340 Joinville-le-Pont</p>
+      <p><strong>Téléphone :</strong> 06.31.09.47.33</p>
+	  <p><strong>Mail :</strong>c.furet@ensemblesaintemarie.fr</p>
+    </section>
+
+    <!-- CONTENU BTS NDRC -->
+    <section id="ndrc" class="tab-content">
+      <h2>BTS NDRC</h2>
+      <p>Le <strong>BTS Négociation et Digitalisation de la Relation Client (NDRC)</strong> forme des commerciaux polyvalents, capables de piloter la relation client à distance, en face-à-face et via les outils numériques.</p>
+      <p>Les compétences visées concernent notamment :</p>
+      <ul>
+        <li>La prospection et le développement de portefeuille clients.</li>
+        <li>La négociation et la vente de solutions adaptées aux besoins des clients.</li>
+        <li>La fidélisation et le suivi de la relation client dans la durée.</li>
+        <li>La mise en œuvre d’actions commerciales et de communication digitale.</li>
+        <li>L’utilisation d’outils numériques (CRM, réseaux sociaux, plateformes de vente en ligne…).</li>
+      </ul>
+      <p>Le BTS NDRC permet une insertion rapide dans les métiers du commerce et de la relation client, ou la poursuite d’études (licence pro, bachelor, écoles de commerce…).</p>
+
+      <div class="box">
+        <h2>Un avantage concurrentiel : le <span class="highlight">CCF</span> en BTS NDRC</h2>
+        <p>Les étudiants du BTS NDRC à l’UFA Sainte-Marie bénéficient également du <strong>Contrôle en Cours de Formation (CCF)</strong> pour certaines épreuves, en lien direct avec leurs missions en entreprise.</p>
+        <h3>✅ Les avantages pour nos élèves</h3>
+        <ul>
+          <li>Des situations d’évaluation ancrées dans le réel : rendez-vous clients, actions de prospection, campagnes digitales…</li>
+          <li>Une évaluation répartie sur la durée, mieux adaptée au rythme de l’alternance.</li>
+          <li>Une mise en valeur des compétences commerciales et relationnelles développées au quotidien.</li>
+          <li>Un accompagnement pédagogique ciblé sur les compétences évaluées.</li>
+        </ul>
+        <p><em>Le CCF en NDRC renforce le lien entre la formation, l’entreprise et la réalité du métier de commercial terrain et digital.</em></p>
+      </div>
+
+      <h2>Des effectifs réduits pour développer son potentiel commercial</h2>
+      <p>En BTS NDRC, les petits effectifs de l’UFA Sainte-Marie permettent :</p>
+      <ul>
+        <li>Des entraînements réguliers aux entretiens de vente et à la négociation.</li>
+        <li>Des retours personnalisés sur la posture commerciale, l’argumentation, la gestion des objections.</li>
+        <li>Un suivi rapproché des missions d’alternance et des portefeuilles clients confiés aux étudiants.</li>
+      </ul>
+
+      <h2>Pourquoi choisir notre UFA pour votre BTS NDRC ?</h2>
+      <ul>
+        <li>Un BTS tourné vers le terrain, la relation client et le commerce digital.</li>
+        <li>Une forte place donnée à la pratique, grâce à l’alternance.</li>
+        <li>Une évaluation en CCF qui met en avant les compétences commerciales acquises dans la durée.</li>
+        <li>De petits groupes, une écoute de proximité et un accompagnement vers l’emploi ou la poursuite d’études.</li>
+      </ul>
+	  <h2>Contact & informations pratiques</h2>
+      <p><strong>Adresse :</strong> 6 rue de l’Église, 94340 Joinville-le-Pont</p>
+      <p><strong>Téléphone :</strong> 06.31.09.47.33</p>
+	  <p><strong>Mail :</strong>c.furet@ensemblesaintemarie.fr</p>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>UFA Sainte-Marie – Joinville-le-Pont &nbsp; | &nbsp; Excellence • Accompagnement • Réussite</p>
+  </footer>
+
+  <script>
+    // Gestion des onglets
+    const buttons = document.querySelectorAll('.tab-button');
+    const contents = document.querySelectorAll('.tab-content');
+
+    buttons.forEach(button => {
+      button.addEventListener('click', () => {
+        const targetId = button.getAttribute('data-target');
+
+        // activer le bon bouton
+        buttons.forEach(b => b.classList.remove('active'));
+        button.classList.add('active');
+
+        // afficher le bon contenu
+        contents.forEach(section => {
+          if (section.id === targetId) {
+            section.classList.add('active');
+          } else {
+            section.classList.remove('active');
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
